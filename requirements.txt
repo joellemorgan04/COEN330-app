@@ -1,0 +1,4 @@
+gradio
+pandas
+geopy
+scikit-learn==1.9.1
