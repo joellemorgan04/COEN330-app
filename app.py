@@ -41,7 +41,7 @@ def predict_ride(startStation, endStation):
     minutes = math.floor(minutes)
     seconds = math.floor(seconds)
 
-    str_hours = str(hours)
+    str_hours = str(hours) + "h"
     str_minutes = f"{minutes:{0}>2}min"
     str_seconds = f"{seconds:{0}>2}s"
 
